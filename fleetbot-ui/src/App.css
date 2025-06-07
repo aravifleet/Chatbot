@@ -1,0 +1,50 @@
+/* Basic styling for the chat window */
+.chat-window {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  max-height: 400px;
+  overflow-y: auto;
+  margin-bottom: 20px;
+  padding: 10px;
+  width: 100%;
+  background-color: #f0f0f0;
+}
+
+/* Style for individual messages */
+.message {
+  max-width: 70%;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 10px;
+  font-size: 14px;
+  word-wrap: break-word;
+  display: inline-block;
+}
+
+/* Bot message styles */
+.message.bot {
+  background-color: #dcdcdc;
+  text-align: left;
+  align-self: flex-start;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+
+/* User message styles */
+.message.user {
+  background-color: #007bff;
+  color: white;
+  text-align: right;
+  align-self: flex-end;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+/* Typing indicator */
+.typing-indicator {
+  font-style: italic;
+  color: #888;
+  margin-top: 10px;
+}
